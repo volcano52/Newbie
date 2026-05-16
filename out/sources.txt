@@ -1,0 +1,11 @@
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\AlarmModule.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\ClockModule.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\Guess_The_Number.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\Jarvis.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\LauncherModule.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\NotesModule.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\OllamaModule.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\ReminderModule.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\SpeechModule.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\TimerModule.java
+C:\Users\HPP-DC\Downloads\jarvis-project\jarvis-project\src\com\jarvis\VoiceModule.java

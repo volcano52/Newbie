@@ -1,0 +1,106 @@
+/* ── J.A.R.V.I.S.  stylesheet ─────────────────────────────────────────── */
+
+.root {
+    -fx-font-family: "Segoe UI", "SF Pro Display", sans-serif;
+    -fx-background-color: #0b0f1a;
+}
+
+/* ── ScrollPane ──────────────────────────────────────────────────────── */
+.scroll-pane,
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: #111827;
+    -fx-border-color: transparent;
+}
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #1e3a5f;
+    -fx-background-radius: 4;
+}
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* ── Tooltip ─────────────────────────────────────────────────────────── */
+.tooltip {
+    -fx-background-color: #1a2235;
+    -fx-text-fill: #f0f4ff;
+    -fx-border-color: #1e3a5f;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-font-size: 11px;
+}
+
+/* ── Dialog ──────────────────────────────────────────────────────────── */
+.dialog-pane {
+    -fx-background-color: #111827;
+}
+.dialog-pane .header-panel {
+    -fx-background-color: #111827;
+}
+.dialog-pane .label {
+    -fx-text-fill: #f0f4ff;
+}
+.dialog-pane > .button-bar > .container > .button {
+    -fx-cursor: hand;
+}
+
+/* ── TextField (global) ──────────────────────────────────────────────── */
+.text-field {
+    -fx-background-color: #1a2235;
+    -fx-text-fill: #f0f4ff;
+    -fx-prompt-text-fill: #475569;
+    -fx-border-color: #1e3a5f;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 7 10;
+    -fx-font-size: 13px;
+    -fx-highlight-fill: #3b82f6;
+    -fx-highlight-text-fill: white;
+}
+.text-field:focused {
+    -fx-border-color: #3b82f6;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.3), 8, 0, 0, 0);
+}
+
+/* ── Slider ──────────────────────────────────────────────────────────── */
+.slider .track {
+    -fx-background-color: #1e3a5f;
+    -fx-background-radius: 3;
+    -fx-pref-height: 4;
+}
+.slider .thumb {
+    -fx-background-color: #3b82f6;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 14;
+    -fx-pref-height: 14;
+}
+
+/* ── CheckBox ────────────────────────────────────────────────────────── */
+.check-box .box {
+    -fx-background-color: #1a2235;
+    -fx-border-color: #1e3a5f;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+.check-box:selected .box {
+    -fx-background-color: #3b82f6;
+    -fx-border-color: #3b82f6;
+}
+.check-box .mark {
+    -fx-background-color: white;
+}
+
+/* ── Button (global hover) ───────────────────────────────────────────── */
+.button:hover {
+    -fx-opacity: 0.88;
+}
+.button:pressed {
+    -fx-opacity: 0.70;
+}
